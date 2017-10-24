@@ -30,4 +30,6 @@ The half-life decay of the accrued resource usage is not done.  This is relative
 
 Also, no work has been done for persistence.  While the user/account/shares data can be read from the _associations_ file on plugin loading, accrued usage values are not persisted.  They will be zeroed out under the current implementation every time the priority plugin is loaded.
 
-Finally, work is needed to create the RPC's that service client commands to display the factors contributing to each job's priority value (analogous to Slurm's sprio command) as well as a detailed display of the factors used to generate the fair-share factor (analogous to Slurm's sshare command).
+In addition, work is needed to create the RPC's that service client commands to display the factors contributing to each job's priority value (analogous to Slurm's sprio command) as well as a detailed display of the factors used to generate the fair-share factor (analogous to Slurm's sshare command).
+
+Finally, tests need to be created that load the priority plugin, run jobs through the system, and verify the computed priority values.
