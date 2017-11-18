@@ -1,4 +1,4 @@
-The fair-share algorithm goes all the way back to LCRM.  Danny Auble and @lipari studied that implementation and devised a variant which we added to Slurm.  I wrote up the original description of that algorithm which is now here:  https://slurm.schedmd.com/priority_multifactor.html
+The fair-share algorithm goes all the way back to LCRM.  Danny Auble and Don Lipari studied that implementation and devised a variant which we added to Slurm.  I wrote up the original description of that algorithm which is now here:  https://slurm.schedmd.com/priority_multifactor.html
 
 This algorithm created a fair-share priority factor that was proportional to the difference between the shares of the cluster assigned to a user and charge account (called an association) and the historical job usage charged to that user/account (measured in allocated cpu-time, but later extended to include any computing resource - i.e., TRES).
 
