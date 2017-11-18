@@ -22,7 +22,7 @@ The methodology is (hopefully) more easy to understand.  At the first level of a
 
 The children of each of these three associations must have fair-share factors that span the range assigned to their parent.  Hence the fair-share factors of any and all descendants of the first association must have fair-share factors that range from 0.0 to 0.3.  All descendants of the second association would fall between 0.3 and 0.5.  The third, 0.5 to 0.8.
 
-This behavior is repeated at each lower level in the hierarchy.  Sibling children of the first level association will fall within divide the 0.0 to 0.3 range.  This pattern repeats for each descendant all the way down to the user leaves of the tree.
+This behavior is repeated at each lower level in the hierarchy.  Sibling children of the first level association will fall within the 0.0 to 0.3 range.  This pattern repeats for each descendant all the way down to the user leaves of the tree.
 
 As with the fair-tree algorithm, ties are allowed.  There could be multiple sibling associations assigned the same fair-share factor.  Such would commonly be the case, for example, for those associations with zero historical usage.
 
