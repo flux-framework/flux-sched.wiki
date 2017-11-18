@@ -8,7 +8,7 @@ The Fair-Tree enhancement devised by developers at BYU was the last and most suc
 
 The success of this algorithm obsoleted some of the earlier fixes, and these earlier fixes were removed from Slurm.  LLNL saw the value of the fair-tree solution and activated it across all of our clusters where it remains to this day.
 
-The only complaint about the use of the fair-tree algorithm was in user-understanding.  Users require transparency in knowing how their job’s priority value was determined.  The `sprio` utility was designed to display the breakdown of every component to the job’s priority calculation.  This included a the fair-share factor.
+The only complaint about the use of the fair-tree algorithm was in user-understanding.  Users require transparency in knowing how their job’s priority value is determined.  The `sprio` utility was designed to display the breakdown of every component to the job’s priority calculation.  This included a the fair-share factor.
 
 The `sshare` utility was designed to display how the fair-share factor was calculated.  This tool lists a line for each association, i.e, user under each charge account they have permission to charge (as entered into the slurmdbd).  Each line shows the shares that user/account has been assigned and additional lines show all of the sibling and parent shares up the association hierarchy.  `sshare` also displays the raw and normalized usage values which historical jobs have charged to each association.
 
